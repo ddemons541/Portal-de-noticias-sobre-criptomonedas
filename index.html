@@ -1,81 +1,143 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="CryptoNews AR: noticias, análisis y tendencias del mundo cripto.">
-<meta name="theme-color" content="#071426">
-<title>CryptoNews AR | Noticias cripto</title>
-<style>
-:root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--line:#1b3b5b;--text:#f4f7fb;--muted:#a8bbcf;--orange:#ff970d;--cyan:#31b8f5;--green:#27c887}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#071426;color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1180px,92%);margin:auto}
-.topline{background:#06101e;border-bottom:1px solid #142b44;color:var(--muted);font-size:.82rem;padding:8px 0}
-.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:linear-gradient(115deg,#071426,#0a2340 60%,#071426);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:17px;padding:27px 0}
-.coin{width:66px;height:66px;border:3px solid var(--orange);border-radius:50%;display:grid;place-items:center;color:var(--orange);font-size:2.6rem;font-weight:800;box-shadow:0 0 28px #ff970d35}
-.brand h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1;margin:0;font-weight:850;letter-spacing:-2px}.brand h1 span{color:var(--orange)}
-.brand p{margin:8px 0 0;color:#c1d2e3;letter-spacing:2px;font-size:.9rem}
-nav{background:#0b1d32;border-block:1px solid var(--line);position:sticky;top:0;z-index:5}
-.navinner{display:flex;align-items:center;gap:23px;min-height:54px;overflow-x:auto;white-space:nowrap}
-.navinner a{font-size:.92rem;color:#dce8f4}.navinner a:hover{color:var(--orange)}
-.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;padding:26px 0}
-.hero-main{min-height:360px;border-radius:18px;padding:clamp(24px,5vw,48px);display:flex;flex-direction:column;justify-content:end;background:linear-gradient(90deg,#061426 2%,#061426d9 42%,#06142620),url('https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1400&q=85') center/cover;overflow:hidden;border:1px solid #244666}
-.kicker{display:inline-flex;width:max-content;background:var(--orange);color:#101827;border-radius:30px;padding:5px 13px;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
-.hero h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.08;max-width:650px;margin:17px 0 12px;letter-spacing:-1px}.hero p{color:#d5e2ef;max-width:570px;margin:0 0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#111827;border:0;border-radius:999px;padding:12px 20px;font-weight:800;cursor:pointer;width:max-content}.btn:hover{filter:brightness(1.08)}
-.support{border:1px solid #244666;border-radius:18px;background:radial-gradient(circle at top right,#173e61,#0b1a2d 62%);padding:30px;display:flex;flex-direction:column;justify-content:center;text-align:center;box-shadow:0 12px 40px #0004}
-.support .heart{font-size:2rem;color:var(--orange)}.support h2{font-size:1.8rem;line-height:1.15;margin:10px 0}.support p{color:var(--muted);margin:0 0 20px}.support .btn{width:100%;font-size:1.05rem}.small{font-size:.78rem;color:var(--muted);margin-top:12px}
-.section{padding:16px 0 34px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}.sectionhead h2{font-size:1.55rem;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:.9rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#39719f}
-.card img{width:100%;height:175px;object-fit:cover;display:block;background:#122b45}.cardbody{padding:17px}.tag{font-size:.72rem;text-transform:uppercase;color:var(--cyan);font-weight:800;letter-spacing:.8px}.card h3{font-size:1.15rem;line-height:1.3;margin:8px 0}.card p{color:var(--muted);font-size:.9rem;margin:0 0 12px}.meta{font-size:.76rem;color:#819bb5}
-.categorybar{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}.chip{border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:#c8d8e8;background:#0b1d32;font-size:.85rem;cursor:pointer}.chip.active,.chip:hover{background:#173a59;border-color:#3475a5;color:white}
-.about{background:linear-gradient(120deg,#0e2944,#0a1a2d);border:1px solid var(--line);border-radius:16px;padding:25px;margin:12px 0 36px}.about h2{margin:0 0 8px}.about p{margin:0;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.footerinner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.empty{color:var(--muted);padding:25px;background:var(--panel);border-radius:12px}
-@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-main{min-height:330px}.grid{grid-template-columns:repeat(2,1fr)}.support{padding:24px}}
-@media(max-width:560px){.brand{gap:12px;padding:22px 0}.coin{width:52px;height:52px;font-size:2rem}.brand p{font-size:.7rem;letter-spacing:1px}.grid{grid-template-columns:1fr}.hero-main{min-height:340px}.sectionhead{align-items:start;flex-direction:column}}
-</style>
-</head>
-<body>
-<div class="topline"><div class="wrap"><span>Información para entender el mercado cripto</span><span id="today"></span></div></div>
-<header><div class="wrap brand"><div class="coin">₿</div><div><h1>CryptoNews <span>AR</span></h1><p>NOTICIAS &nbsp; • &nbsp; ANÁLISIS &nbsp; • &nbsp; TENDENCIAS</p></div></div></header>
-<nav><div class="wrap navinner">
-<a href="#inicio">Inicio</a><a href="#noticias">Últimas noticias</a><a href="#noticias" data-filter-link="Bitcoin">Bitcoin</a><a href="#noticias" data-filter-link="Ethereum">Ethereum</a><a href="#noticias" data-filter-link="Altcoins">Altcoins</a><a href="#noticias" data-filter-link="Mercados">Mercados</a><a href="#noticias" data-filter-link="Regulación">Regulación</a><a href="#sobre">Sobre nosotros</a>
-</div></nav>
-<main class="wrap" id="inicio">
-<section class="hero">
-<div class="hero-main"><span class="kicker">Bienvenidos a CryptoNews AR</span><h2>El mundo cripto, explicado con claridad.</h2><p>Noticias, contexto y tendencias para seguir de cerca el ecosistema de los activos digitales.</p><a class="btn" href="#noticias">Explorar noticias&nbsp; →</a></div>
-<aside class="support" id="apoyar"><div class="heart">♡</div><h2>Apoyá nuestro proyecto</h2><p>Ayudanos a mantener este portal independiente y a seguir publicando información todos los días.</p><a class="btn" id="supportButton" href="#apoyar">♥ &nbsp; Apoyar mensualmente</a><div class="small">Aporte mensual voluntario. Todas las noticias siguen siendo gratuitas.</div></aside>
-</section>
-<section class="section" id="noticias"><div class="sectionhead"><div><h2>Últimas noticias</h2><p>Información y novedades del ecosistema cripto.</p></div></div>
-<div class="categorybar" id="filters"><button class="chip active" data-filter="Todas">Todas</button><button class="chip" data-filter="Bitcoin">Bitcoin</button><button class="chip" data-filter="Ethereum">Ethereum</button><button class="chip" data-filter="Altcoins">Altcoins</button><button class="chip" data-filter="Mercados">Mercados</button><button class="chip" data-filter="Regulación">Regulación</button></div>
-<div class="grid" id="newsGrid"></div>
-</section>
-<section class="about" id="sobre"><h2>Sobre CryptoNews AR</h2><p>Somos un portal independiente dedicado a acercar las noticias, tendencias y conceptos del mundo de las criptomonedas en español. Nuestro objetivo es informar con claridad y ayudar a nuestros lectores a comprender un ecosistema que cambia todos los días.</p></section>
-</main>
-<footer><div class="wrap footerinner"><span>© <span id="year"></span> CryptoNews AR. Todos los derechos reservados.</span><span>Contenido informativo. No constituye asesoramiento financiero.</span></div></footer>
+
 <script>
-// EDITÁ ESTA LISTA PARA PUBLICAR TUS NOTICIAS. Reemplazá títulos, textos, categorías, fechas e imágenes.
-const noticias = [
- {categoria:"Bitcoin",fecha:"EDITAR FECHA",titulo:"Bitcoin: las claves para seguir la evolución del mercado",resumen:"Agregá aquí un resumen breve de la noticia y contá por qué es importante para el ecosistema.",imagen:"https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=900&q=80",url:"#"},
- {categoria:"Ethereum",fecha:"EDITAR FECHA",titulo:"Ethereum y el desarrollo de nuevas aplicaciones",resumen:"Usá este espacio para explicar novedades sobre la red, sus actualizaciones y su comunidad.",imagen:"https://images.unsplash.com/photo-1622630998477-20aa2883a8b5?auto=format&fit=crop&w=900&q=80",url:"#"},
- {categoria:"Mercados",fecha:"EDITAR FECHA",titulo:"Qué factores están moviendo al mercado cripto",resumen:"Comentá los principales movimientos del mercado y los factores que pueden influir en los precios.",imagen:"https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80",url:"#"}
-];
-const grid=document.getElementById("newsGrid");
-function renderNews(filter="Todas"){
- const items=noticias.filter(n=>filter==="Todas"||n.categoria===filter);
- grid.innerHTML=items.length?items.map(n=>`<article class="card"><a href="${n.url}"><img src="${n.imagen}" alt="" loading="lazy"><div class="cardbody"><div class="tag">${n.categoria}</div><h3>${n.titulo}</h3><p>${n.resumen}</p><div class="meta">${n.fecha} &nbsp; • &nbsp; Leer artículo →</div></div></a></article>`).join(""):`<div class="empty">Todavía no hay noticias en esta categoría. Volvé pronto.</div>`;
+const grid = document.getElementById("newsGrid");
+let noticias = [];
+let filtroActual = "Todas";
+
+function renderNews(filter = "Todas") {
+    filtroActual = filter;
+    grid.innerHTML = "";
+
+    const items = noticias.filter(n =>
+        filter === "Todas" || n.category === filter
+    );
+
+    if (!items.length) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = noticias.length
+            ? "Todavía no hay noticias en esta categoría."
+            : "Estamos recopilando las últimas noticias. Volvé pronto.";
+        grid.appendChild(empty);
+        return;
+    }
+
+    items.forEach(n => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const link = document.createElement("a");
+        link.href = n.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        const body = document.createElement("div");
+        body.className = "cardbody";
+
+        const tag = document.createElement("div");
+        tag.className = "tag";
+        tag.textContent = n.category || "Criptomonedas";
+
+        const title = document.createElement("h3");
+        title.textContent = n.title;
+
+        const description = document.createElement("p");
+        description.textContent = n.description || "Leé la noticia completa en su fuente original.";
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+
+        let dateText = "";
+        if (n.date) {
+            const date = new Date(n.date);
+            if (!isNaN(date.getTime())) {
+                dateText = date.toLocaleDateString("es-AR");
+            }
+        }
+
+        meta.textContent =
+            (n.source || "Fuente original") +
+            (dateText ? " • " + dateText : "") +
+            " • Leer noticia →";
+
+        body.append(tag, title, description, meta);
+        link.appendChild(body);
+        card.appendChild(link);
+        grid.appendChild(card);
+    });
 }
-renderNews();
-document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderNews(b.dataset.filter)}));
-document.querySelectorAll("[data-filter-link]").forEach(a=>a.addEventListener("click",()=>{const f=a.dataset.filterLink;document.querySelectorAll("[data-filter]").forEach(x=>{x.classList.toggle("active",x.dataset.filter===f)});renderNews(f)}));
-document.getElementById("today").textContent=new Intl.DateTimeFormat("es-AR",{dateStyle:"full"}).format(new Date());
-document.getElementById("year").textContent=new Date().getFullYear();
-// PEGÁ AQUÍ tu enlace real de suscripción de Mobbex, entre las comillas.
-const MOBBEX_SUBSCRIPTION_URL="";
-if(MOBBEX_SUBSCRIPTION_URL){document.getElementById("supportButton").href=MOBBEX_SUBSCRIPTION_URL;document.getElementById("supportButton").target="_blank";document.getElementById("supportButton").rel="noopener"}
+
+async function cargarNoticias() {
+    try {
+        const response = await fetch("./news.json?v=" + Date.now());
+
+        if (!response.ok) {
+            throw new Error("No se pudo cargar news.json");
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+            throw new Error("Formato de noticias incorrecto");
+        }
+
+        noticias = data;
+        renderNews(filtroActual);
+
+    } catch (error) {
+        console.error("Error cargando noticias:", error);
+        grid.innerHTML = "";
+
+        const message = document.createElement("div");
+        message.className = "empty";
+        message.textContent =
+            "No pudimos cargar las noticias en este momento. Intentá nuevamente más tarde.";
+
+        grid.appendChild(message);
+    }
+}
+
+document.querySelectorAll("[data-filter]").forEach(button => {
+    button.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach(b =>
+            b.classList.remove("active")
+        );
+
+        button.classList.add("active");
+        renderNews(button.dataset.filter);
+    });
+});
+
+document.querySelectorAll("[data-filter-link]").forEach(link => {
+    link.addEventListener("click", () => {
+        const category = link.dataset.filterLink;
+
+        document.querySelectorAll("[data-filter]").forEach(button => {
+            button.classList.toggle(
+                "active",
+                button.dataset.filter === category
+            );
+        });
+
+        renderNews(category);
+    });
+});
+
+document.getElementById("today").textContent =
+    new Intl.DateTimeFormat("es-AR", { dateStyle: "full" }).format(new Date());
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// Enlace de suscripción de Mobbex: se configura cuando tengas el enlace.
+const MOBBEX_SUBSCRIPTION_URL = "";
+
+if (MOBBEX_SUBSCRIPTION_URL) {
+    const button = document.getElementById("supportButton");
+    button.href = MOBBEX_SUBSCRIPTION_URL;
+    button.target = "_blank";
+    button.rel = "noopener noreferrer";
+}
+
+cargarNoticias();
 </script>
-</body></html>
