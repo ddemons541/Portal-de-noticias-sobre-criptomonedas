@@ -1,31 +1,5 @@
 
-<script>
-const grid = document.getElementById("newsGrid");
-let noticias = [];
-let filtroActual = "Todas";
-
-function renderNews(filter = "Todas") {
-    filtroActual = filter;
-    grid.innerHTML = "";
-
-    const items = noticias.filter(n =>
-        filter === "Todas" || n.category === filter
-    );
-
-    if (!items.length) {
-        const empty = document.createElement("div");
-        empty.className = "empty";
-        empty.textContent = noticias.length
-            ? "Todavía no hay noticias en esta categoría."
-            : "Estamos recopilando las últimas noticias. Volvé pronto.";
-        grid.appendChild(empty);
-        return;
-    }
-
-    items.forEach(n => {
-        const card = document.createElement("article");
-        card.className = "card";
-
+<
         const link = document.createElement("a");
         link.href = n.url;
         link.target = "_blank";
