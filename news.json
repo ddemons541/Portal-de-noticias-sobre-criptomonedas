@@ -1,19 +1,155 @@
 [
   {
+    "title": "Bitcoin poscuántico: desarrolladores proponen Waystone para blindar la red ante computadoras cuánticas - Criptotendencias",
+    "description": "Bitcoin poscuántico: desarrolladores proponen Waystone para blindar la red ante computadoras cuánticas Criptotendencias",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Q21OX3l1RFoxQmpfdklOdFFXbWN3Y19fNzVSSXpfdFBVOTRWUDd3WndnUERac0RrUVZBZWcydVpUYTJfSUdWU3FuZDJHeklyYzJnVHhFaWlNcHVPQ0pSXzgxTEgtVnNXcmYyeFNfTy04R2Z3WDBFUHdR?oc=5",
+    "source": "Criptotendencias",
+    "category": "Bitcoin",
+    "date": "2026-12-18T07:01:30+00:00"
+  },
+  {
+    "title": "Criptomonedas hoy: cotización de las principales divisas digitales al 18 de diciembre - La Nación",
+    "description": "Criptomonedas hoy: cotización de las principales divisas digitales al 18 de diciembre La Nación",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzZBVldBc3JZMllZSHJiNHZhY2dTN1U0Qml6RzhZb2hjSktBSWIxYzBGV2kzcFQ4eTdMVGZNR2VvaXhhNHktUXc0aGJQLUVuVjlvTThpM0lLWFcyUlp4c0ZDNjNrZkRIUFU3QWpTY2Rhc2luQy03QzEtRlk2eWVQeUhvR3ZPZ0RfNU4wUFpZUy1TNkJsVmxRSFhrNlNJYmlIcEg3VEVFUnA5QkcwWDdKZWlwQlV4eFB1bTYyNHJWdElSN0ItX3pNTDB3ZTFlWkltLTZz?oc=5",
+    "source": "La Nación",
+    "category": "Mercados",
+    "date": "2026-12-18T07:00:00+00:00"
+  },
+  {
+    "title": "Precio del Ethereum hoy: actualización en tiempo real al 18 de diciembre - La Nación",
+    "description": "Precio del Ethereum hoy: actualización en tiempo real al 18 de diciembre La Nación",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmE5V0VNV3A4dWNodFVldVRYRlhxYl9LTkxZUURvTVY2NWNQX19YNTZ6VmlaY09UTzVLQ3RkcU9ER1dvdUxocUR5b0ZRM1ZuNnotLUZiOWZrbHNFaXY1VnRINDJmT3p1X1VfZWliN3Y2SUU2dUN5VDlMMTdOdW9yTXI3ZERKdHY4c0hMWGVqcC1kVS1JeEtTbjVmdkVYSVFRTDJjSVlGNXBJcU5wZmZBQ0V0R0lpMmJ1U0FUVHpWLUFBZw?oc=5",
+    "source": "La Nación",
+    "category": "Ethereum",
+    "date": "2026-12-18T07:00:00+00:00"
+  },
+  {
+    "title": "Precio del Bitcoin hoy: actualización en tiempo real al 18 de diciembre - La Nación",
+    "description": "Precio del Bitcoin hoy: actualización en tiempo real al 18 de diciembre La Nación",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ01wYV91TWVBVW1iWkw1ZmY5MEZqS2xYUVVLLUQ1YkN0NzU4NDgyYjJ3d05CNjRoUDQtX01hZDBfZlc3WHZZMnRHVHFOTmM4RGxnWXBvVUFpQnowRkp3SjdQb1d4Q2hxTTlQcXNLaElQYkF4STVwY1lBTlM4QTU2ZTlLbmdXUU5uSlgyR2lXVkNkT3B2cV9sc05kUDNNSTNVZ2VraHdpdHBTRHAyeDZWMFlYbGFkX0tnZGE2TjlNdHU?oc=5",
+    "source": "La Nación",
+    "category": "Bitcoin",
+    "date": "2026-12-18T07:00:00+00:00"
+  },
+  {
+    "title": "Jordi Visser adoptará una estrategia agresiva en Bitcoin por encima de los 60.000 dólares - CoinMarketCap",
+    "description": "Jordi Visser adoptará una estrategia agresiva en Bitcoin por encima de los 60.000 dólares CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjI4dl9Xd3FDUEpuUkZ6VHBKY0RKdlhxYWt5cVFRNEloZkpxeERQY2FYSjJjOWNJV01PQTViamZWQWtFVEtSZ1AzM29HdnM5c3dQTlcxb1VzQUJLTzNwaXNGZnNkZDFTVWdFTUd4VThUN1VYY1pLQjZEalZfQmFxQWcwNHVHV3ZQU01IUExScWM?oc=5",
+    "source": "CoinMarketCap",
+    "category": "Bitcoin",
+    "date": "2026-12-18T06:30:00+00:00"
+  },
+  {
+    "title": "Balchunas compara la caída del ETF spot de Bitcoin con QQQ en 2002 mientras la Fed sacude las acciones - Yahoo",
+    "description": "Balchunas compara la caída del ETF spot de Bitcoin con QQQ en 2002 mientras la Fed sacude las acciones Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREpsVnRGdXdyMGZFWkdFSjJKUkRaNmxfMVE0N3I0UkNZT3huVENPQmxqWUV3MXY3VXpYTUFuZUVBZmxpd2lrblRXMi1NeTFLVDRRak9jU2FtNXAyR0k2ZWFEMHpEQ0JPdGJ3bDJCeWxrdXJMaXBwajRhTmR5WVdPMHFCVzdmbjdMMFZXQmlmZ2o0bTk3?oc=5",
+    "source": "Yahoo",
+    "category": "Bitcoin",
+    "date": "2026-12-18T06:00:00+00:00"
+  },
+  {
+    "title": "Balchunas compara la caída del ETF spot de Bitcoin con QQQ en 2002 mientras la Fed sacude las acciones - BeInCrypto",
+    "description": "Balchunas compara la caída del ETF spot de Bitcoin con QQQ en 2002 mientras la Fed sacude las acciones BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5RjdaUWpMbll4blpTY1JmWGNtWkdaRXg1WlNabmp4QVRsTkpsVk9ReXFEOVpKcHRmQkpaT2RyN3Z4eFhTZ0swVVVFSlk4bnJGcFA1VkZDNjBIUHl3MUlBakU0emthQXdqS3hqRDVJMFAxMUJsMWJZ?oc=5",
+    "source": "BeInCrypto",
+    "category": "Bitcoin",
+    "date": "2026-12-18T06:00:00+00:00"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-18T06:00:00+00:00"
+  },
+  {
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "description": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+    "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+    "source": "CoinDesk",
+    "category": "Bitcoin",
+    "date": "2026-12-18T05:30:56+00:00"
+  },
+  {
+    "title": "Bitcoin cash (BCH) enfrenta presión técnica y volumen débil el 18 de diciembre de 2026 - DiarioBitcoin",
+    "description": "Bitcoin cash (BCH) enfrenta presión técnica y volumen débil el 18 de diciembre de 2026 DiarioBitcoin",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWtSLU9mNVVHN1c2TWZmRmxSZ211dVZ3XzFXeEdFV2I0TEFraGJQOWxvNHd3ejI5TmsxWDVId3U5dm4wVGx4Z3JrNFFGSzRVRUxieVdiMkdkNldyUzhROGh1MDR5bkNKOEdyeThoaHRaUEJKdWFRdEt5Nm9mLVlmdVlJNlFsTGRrMTNMUFhBVkgxUzRpdVc4QnFfdTVxcm5IZHQtQlhPZmVRODZ5QzFkNmczSzJXZlJSUWxrclAwbllRUQ?oc=5",
+    "source": "DiarioBitcoin",
+    "category": "Bitcoin",
+    "date": "2026-12-18T05:20:33+00:00"
+  },
+  {
+    "title": "Ethereum rebota 1,99% y encara resistencias técnicas el 18 de diciembre de 2026 - DiarioBitcoin",
+    "description": "Ethereum rebota 1,99% y encara resistencias técnicas el 18 de diciembre de 2026 DiarioBitcoin",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmg3ZVNnSGdPYVZ5a1c0N3c3RHVfY3dEY1o5RlZZTF9aTk1FOVc2eFlZSV9TWTVwWlBFenQtRGZQNVlTekxIZGpmbmNxTEMyQ0o5b1dMd2hrNms3anFZZHdmRmdJakZiTUJrUUZwTVRNZVNlR1Z6ejVUVEJXZFNUQ25lTUowS0wwVnNKYWxNMXQ5VlBKa0dvbi05U2pEcklhblpuZEE5ZkVJZ282T3l6Yy1TeFVSY3Rz?oc=5",
+    "source": "DiarioBitcoin",
+    "category": "Ethereum",
+    "date": "2026-12-18T05:15:00+00:00"
+  },
+  {
+    "title": "Bitcoin, BTC y señales de cautela: análisis del 18 de diciembre de 2026 - DiarioBitcoin",
+    "description": "Bitcoin, BTC y señales de cautela: análisis del 18 de diciembre de 2026 DiarioBitcoin",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjJoVTQ2bHZ6SVNPUjNSWF9CM3FPTGlFRWRsR0xqWTZ1OU52Y3U2YTRJY0dkYlhaTEdjVjZ6QTJvbWZubnIwTHhTVTR0cVBQSGtGTFN6NXZpUmowUVpTSFRYbG1xc2JPaHpNMjRvTjJOemFtcGFIRU5FRl9ZdWU0RXZMLUg2bDRUUjJCb01BcGE0alhkemR6WWZxZU52eHZQQlJ3T3ZxTl9HTDI1Umc?oc=5",
+    "source": "DiarioBitcoin",
+    "category": "Bitcoin",
+    "date": "2026-12-18T05:04:08+00:00"
+  },
+  {
+    "title": "Rally de bitcoin: supera 46.000 dólares y MSTR sube 10% - Criptotendencias",
+    "description": "Rally de bitcoin: supera 46.000 dólares y MSTR sube 10% Criptotendencias",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YVDNzS0VrUnRoenJTbElXdUFwV2FOeTJlN28xWHpScHVSbVo1RUV5dFZZZjNkMWR2UG1wcmRfR0Jmb0pCWDNmbmUxZnROcW1CZkhERkFpM3pFSU9Jbmh0QzFCLVdyYzBBamVQUmc1VXJRZw?oc=5",
+    "source": "Criptotendencias",
+    "category": "Bitcoin",
+    "date": "2026-12-18T05:01:30+00:00"
+  },
+  {
+    "title": "Timmer de Fidelity dice que Bitcoin y los bonos han intercambiado lugares en los rendimientos de tres meses - Yahoo",
+    "description": "Timmer de Fidelity dice que Bitcoin y los bonos han intercambiado lugares en los rendimientos de tres meses Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVdqUDhNS0ZGOFpzTEg5RWVVQTFDYTNZYTh6NEtRU1AxUUJDWWo1ZGNmcU9hZ01rNFo4a05EcUtWd3FvX01zYlVCU3lNVm1uMm9NMTM5cFNieXQtbHllZE1NOFZoMVo3amZsaEZ0aEw1cUpzc1IzZ3RwcS1GdE1UcHFNdldfeVFIR2sybktvZWhnUHRHdzIza2RBQko?oc=5",
+    "source": "Yahoo",
+    "category": "Bitcoin",
+    "date": "2026-12-18T05:00:00+00:00"
+  },
+  {
+    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+    "description": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Ethereum",
+    "date": "2026-12-18T04:43:46+00:00"
+  },
+  {
+    "title": "Las empresas cripto abogan por la flexibilidad en la actualización cuántica de Ethereum - TradingView",
+    "description": "Las empresas cripto abogan por la flexibilidad en la actualización cuántica de Ethereum TradingView",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwMnFzZF9ycGJiT3h2eFZfbjRZd2Z0dHNsN0pyeGtmYzZxT2JLUUludEVNazdCT1RQVWdFOHAzcWxOdG81V2MyS0w2R1MyNHRKXzF5VmUtLVFETW9lbXNSNkN0ZTNURk1hVnU0MFNvTQ?oc=5",
+    "source": "TradingView",
+    "category": "Ethereum",
+    "date": "2026-12-18T04:43:00+00:00"
+  },
+  {
+    "title": "Top 3 Pronóstico de precios: Bitcoin, Ethereum, Ripple – BTC, ETH y XRP hacen una pausa tras un rebote moderado mientras persisten los riesgos - FXStreet",
+    "description": "Top 3 Pronóstico de precios: Bitcoin, Ethereum, Ripple – BTC, ETH y XRP hacen una pausa tras un rebote moderado mientras persisten los riesgos FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUTNubkp3aDlVVUpLWnp6TVM5S3pEbkxZRUhHeExZTk9yWkxEYmZ0QjY2YmM0WG1TQ2xpT21BdFRoaVFza2VJLWpjSGdXRnVCLWFEU2dWT1d1WnRqQ3U3cVhpd1FCNm52SnlEY2JVZUU0T0VFMV9mWkg0aHRKTUhrdTJQVV9YTlNkdXNfTHIxOWVMZEp5UWdic1B5M3JYbmVSV284cVM0ZFhHQlZwbVpXUjh4M0M5MUZyZlM0Ry1vNjNYd3ZQTHhuTjAxb092a0k3ZmJoWlU1Q1BDWlphTHhrMVJRSGMzWm9TcTZ5WjZwQ3dSQU40SjhIRVg2UHp3VFk1eEt5XzM1S1psbWU0X1lxLUJmRnNRVFk0Tmp3TU1MWQ?oc=5",
+    "source": "FXStreet",
+    "category": "Ethereum",
+    "date": "2026-12-18T04:08:42+00:00"
+  },
+  {
+    "title": "El bitcoin se hunde un 50% en 2026 y fracasa como activo refugio - Finanzas.com",
+    "description": "El bitcoin se hunde un 50% en 2026 y fracasa como activo refugio Finanzas.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYklSMnBUSTd2QjQxcHJRRjRWZktEVXNtUF9YYS1YUXU3S3VHeWRvY1ZDTTRLajlUUXFUdGozT29mVUJjdks4bVJsWUdzSGgwR0thN2trV0VjTHJabzFDOW1kalVBa0ZPXzRjTERrNHl3R2Z5Zm5zWXJvOWdteHExZzQ2WmNRUjBReEHSAY8BQVVfeXFMTldJeW5TMmlBTW91RS1KcVMxMFhWcDdSdnY2OVBUUDZPNkV6dk96TFBFMnNsS0VNazRnX3BkWGZfVFViSkxtbWVQclFqb1FWUU1zeGE3TnZaOXhkeGlSTFdRZ1o2b1NLd185LVdvaVdodkRlaHhSaC1kazdTbUpQSTdMNzFvN2tVTzI3VG53M28?oc=5",
+    "source": "Finanzas.com",
+    "category": "Bitcoin",
+    "date": "2026-12-18T03:55:00+00:00"
+  },
+  {
     "title": "Bitcoin se mantiene por debajo de los 45.000 dólares y acumula pérdidas semanales - Investing.com España",
     "description": "Bitcoin se mantiene por debajo de los 45.000 dólares y acumula pérdidas semanales Investing.com España",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdkxkMjlLSzFJMmpCMGtON19scVhkQzJsUE1sN200WVkzNDBDT0NodVM2WWRkY2VQQnFDTVlpZEhzYU9jUmpvYzVab0VYV0R1OXpHbDkxN0JaNUgxd1Y5REhqdTBtbURlUjBzeTVTaXVDdFdVRFlIN3I1blZOT0hfMTlVREtkNTFvNlkwRWZwcjltSzdGVHBZeWpGQ3hiNTVGWjJZNEpHM2xvTVR3dWpKdV83ZlBaRURJOTVWRFpMQzJQZXBScFBFU3ZOazBkdDJKZzNvaw?oc=5",
     "source": "Investing.com España",
     "category": "Bitcoin",
     "date": "2026-12-18T02:53:00+00:00"
-  },
-  {
-    "title": "Cómo Binance protegerá miles de millones en criptomonedas de amenazas cuánticas - Bitcoin News",
-    "description": "Cómo Binance protegerá miles de millones en criptomonedas de amenazas cuánticas Bitcoin News",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNld1a3RJZjZNcXE0ejZGbElpUEtZTnkxUGFNeWR4WlJuVXBmR0lUb21OTWpZa0Y4R3JSckM4Yjg4amdfSTNBN2ZmbnRZZTdlSTRmaVZtMmo4S2RoSXFEVWtBaFZBTTVoMnpoeXNjbkhxLUFCenlfeDM2dHZrbnJtV1ljYW1FWWpVU1dmV3ByWkZBS3BFYlFJNjdzelRjdWh6WFZKeW44LW9lRXd3RXhtSGZ2b3dBbWd6?oc=5",
-    "source": "Bitcoin News",
-    "category": "Bitcoin",
-    "date": "2026-12-18T02:30:57+00:00"
   },
   {
     "title": "El interés corto de Bitcoin ETF alcanza un récord a medida que los temores cuánticos se profundizan, según JPMorgan - investingLive",
@@ -24,6 +160,14 @@
     "date": "2026-12-18T02:04:10+00:00"
   },
   {
+    "title": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás - BeInCrypto",
+    "description": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGhaY083b3lHb0tMZEtzNGlKN0x2b3RsZkFTU2NLRFA3dE15a2lqNUxQOTRkeTA1d2pPYXl2OEdSaHZUb1doMk1TZHFmeENzc2MzOVU3c1pKLWozSTJMSDVTYUYxVGlPOUxXanZVX19KMXZkZkR4RTM2bndvTmluRVo5ZlZ2UWtq?oc=5",
+    "source": "BeInCrypto",
+    "category": "Ethereum",
+    "date": "2026-12-18T02:00:00+00:00"
+  },
+  {
     "title": "Criptomonedas hoy: cotización de las principales divisas digitales al 17 de diciembre - La Nación",
     "description": "Criptomonedas hoy: cotización de las principales divisas digitales al 17 de diciembre La Nación",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRFVaM0pQRlIxcEtsMDVxaUFqVEgyakI3WFhzLW4wUG90bVA2RUtZTGZhMWtudmZPSUU4QjNGVnRkVHB0RVRjbWpCQWRmRzl0YUU2enU4SkNmQ0Q1bFJfWURWd0ZXN0wxc2lwRXdLZ1RGSWlNclVoNjZOQWtlNHhFeDBQRUh6aXhMZnNrQ01aNGFxbFE3eXhoa084U1N2Uy12QVVYdjFhX3hqQmwwbExJVmNqV1F5QlNKSENBcHd4bU5VUzlXYUxTS2ZOQl9BWElwRkdN?oc=5",
@@ -32,19 +176,11 @@
     "date": "2026-12-18T02:00:00+00:00"
   },
   {
-    "title": "Bitcoin hoy: precio, cotización y variación del mercado al 17 de diciembre - La Nación",
-    "description": "Bitcoin hoy: precio, cotización y variación del mercado al 17 de diciembre La Nación",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjZITXBnU0R6cUtOYWxEaHZUOFMzWmNuYUFOWTJENXlWSWpLVmw4cVluNVAzWmtybDk4eE0xMzU1RmVFV0w3aXB5ZHN1NWRpOGotUDR0a2tlYnY0MXJhTjVQUEpfMDZJU19OVTFFaU1nU0FGc012c2hEdkRNRFRUa0dDZDRKMXN1RkdLTlBidEVXN2ItclBhUGJzbE5fUjQxaXpjYkU5amNyZEdfWE5DTV82UGpuNWdQTHR3WlhQZ3B3RTA?oc=5",
-    "source": "La Nación",
+    "title": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin - BeInCrypto",
+    "description": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4TzBkSk85VDhONUg3TkxtbkJ5bXVRS2ZVYkJlQ1VLRTVHNVVCU0lBNzVzazc5NllsVEtoMERsTWhJT0JIZXlOdFhBNXdFT3lscG9wUVNFbzBLTWFDenZKa0pJeV9NUWtjVjhpZ19ZREdjRTl0Q2RTcg?oc=5",
+    "source": "BeInCrypto",
     "category": "Bitcoin",
-    "date": "2026-12-18T02:00:00+00:00"
-  },
-  {
-    "title": "Ethereum hoy: precio, cotización y variación del mercado al 17 de diciembre - La Nación",
-    "description": "Ethereum hoy: precio, cotización y variación del mercado al 17 de diciembre La Nación",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGdXM1BJSDlpcFdybXl1NERMbXRZUXdsZHFXMlBWWFNURktQUU8wWlVWdGxPeG4tQURvLTdBWHBoalROWWR2SzFkbzV0bzU2SGNBUXZpSlQyeGRQN0FQT0U2cHFBMWE0TFV0ZUZJdUMyQ2ptcUdsenhzeFBkNGsyM2hfZ0FWVF9rOGZnVjE2TWNqbDQyMk95bmVwMmxsRXpRcEx3M3pXVjMzaHNSa2RpTkNWRDhEdkpGQi1QTkZtQjg1WUpp?oc=5",
-    "source": "La Nación",
-    "category": "Ethereum",
     "date": "2026-12-18T02:00:00+00:00"
   },
   {
@@ -96,20 +232,20 @@
     "date": "2026-12-18T01:00:00+00:00"
   },
   {
-    "title": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás - BeInCrypto",
-    "description": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGhaY083b3lHb0tMZEtzNGlKN0x2b3RsZkFTU2NLRFA3dE15a2lqNUxQOTRkeTA1d2pPYXl2OEdSaHZUb1doMk1TZHFmeENzc2MzOVU3c1pKLWozSTJMSDVTYUYxVGlPOUxXanZVX19KMXZkZkR4RTM2bndvTmluRVo5ZlZ2UWtq?oc=5",
-    "source": "BeInCrypto",
-    "category": "Ethereum",
-    "date": "2026-12-18T01:00:00+00:00"
-  },
-  {
     "title": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible” - BeInCrypto",
     "description": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible” BeInCrypto",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2Ql9iMENwV1BybG1sRGhOY05tdnpVZWZfdXpTLXFzTUxYdDZOTmZQTWNVSEphSW1LcnhVY012aW5HVFg4RGthNHI0SHJaeU90T0RSTlNjV2t4N0RaZnRRbnRSQXZaeEx1V2swaWJoMmRzSkFhbXpuLQ?oc=5",
     "source": "BeInCrypto",
     "category": "Bitcoin",
     "date": "2026-12-18T01:00:00+00:00"
+  },
+  {
+    "title": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas - CriptoNoticias",
+    "description": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas CriptoNoticias",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQjJ5MUVXM2pZLVJmX29PZ3FfWkVKY3hsS3BSMU56Y2tDeklNUHBBNzJLRmFVem5iSENnQWtRa3ZkVUtZYmlhUHMxNVNuQlZ0VFV4MnZmd1gtSC1tYTdvaFJ2a0ZOZjFTMnlUejZPbEFOT1gwNmJEc1RJSlU4Ul9USXBYb0JFZF9rZVNz?oc=5",
+    "source": "CriptoNoticias",
+    "category": "Bitcoin",
+    "date": "2026-12-18T00:46:49+00:00"
   },
   {
     "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -136,28 +272,20 @@
     "date": "2026-12-18T00:01:29+00:00"
   },
   {
-    "title": "Ethereum obtiene la puntuación de menor riesgo blockchain de S&P frente a Solana y Arbitrum - DiarioBitcoin",
-    "description": "Ethereum obtiene la puntuación de menor riesgo blockchain de S&P frente a Solana y Arbitrum DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2V1a09sbGZHZ0l2cTJXTjFKdGMxRlBZUk12ZC1UT0l1RVl5VS1aLVFmaFhWYzEwR1RyYjJaNkFRQWRHZzgzZU5URk1KdkY5MVZOYnIwNlVYUWlPM3ptMzFLaFFxTW0tUUYwRnc3b0ZhVHRqcjBHcVJvMmxHYUJ5SUdSNzRGWGdoUEgwMnphU21lMHRid3FqTFNnR2pQUUdMU2pDQmxMeklrWUk0MmE1RnBWZHNyd2NXMDRUZDEwaDRMQ2lLSFFZRDZpelA?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Ethereum",
-    "date": "2026-12-17T23:34:15+00:00"
-  },
-  {
-    "title": "Ethereum (ETH) rebota 5,56% el 17 de diciembre de 2026, pero la tendencia amplia sigue débil - DiarioBitcoin",
-    "description": "Ethereum (ETH) rebota 5,56% el 17 de diciembre de 2026, pero la tendencia amplia sigue débil DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0VXUk96OTZReF94UVk1R2tFV1Q3V1E4SExVbkFndDFaelhRSVpLN25WU1lMWFY1eWZvdUp4WC12NmpxN05uRnRFVHk4bUVBX3FVeFFCTTNjNVRJWTZxZ3RxTzZFSHA3b1RtVzNzckJJZ1NVejFCNm95OEk2QkZsVVQtYzAyNmQ4LWliS3g3ejFyMUdXeFo3QVlBREZMaWN5S2lTbnVTRXBoZDR2Smg0UFBVYTh4MkF6VzJwM1NBR3FkNkMybGc?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Ethereum",
-    "date": "2026-12-17T23:06:57+00:00"
-  },
-  {
     "title": "El nuevo plan de seguridad de Bitcoin: más fácil de adoptar, pero con más riesgo - Observatorio Blockchain",
     "description": "El nuevo plan de seguridad de Bitcoin: más fácil de adoptar, pero con más riesgo Observatorio Blockchain",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFJZUmJiRG9xWjI0S2lVUnJSbjBTYVFQdUJ1eWgxQnVFUFlSNmswOUNkbHMtUkstUFpSOGNROVg3b2FxWU5tbWNYaThfUlNHMlNuSTRQOGJhOFpYNHRrVUM2NjhzbjFGckdLTE1LNmgwZ0ZUbkxWZUdsZ3FTQVZtbnJHUnNoUmotQ0RHQThxRmNoUkZNdHNuN0ZIaWVpUDZBY2h3OE9KSUVJdjA?oc=5",
     "source": "Observatorio Blockchain",
     "category": "Bitcoin",
     "date": "2026-12-17T23:01:45+00:00"
+  },
+  {
+    "title": "Worldcoin ya no escaneará ojos en Argentina a cambio de criptomonedas - iProUP",
+    "description": "Worldcoin ya no escaneará ojos en Argentina a cambio de criptomonedas iProUP",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjd4WkhZcVVfV2NUOUlkZHV0alhaUUtLQ2FIV2V1aUhnR295dUc3eUpFaUJaeVdLaU1EWFBnSjJJQVNMZ0ZQRklRRW9YTlFDWjIyZURvc1JwaTRpU1BUZ1daaEp2ajJsY1RpRV8xQ1NLelZlYnA0cXc3SUNmN01iYmJKbmNucFFjblJUMm1oV1U3aHl0QWI2cmdmaFViZmk4QmVKQS1ETllqbDhoWWc5TENjMkRNUdIBuwFBVV95cUxOZEltVFNtenIxbldpVnVDdjgzUW1Zc1FRYTZCTHNZM1BMN2xqVndxbUZuVHVjdElZTVltWHJZcFBIcXFldUp4OW51aGZOMGZWTjktcGNIN1BodUNEdENwZTBhLVdPMGxnOG1NRGtKTGY0em5IU2NPODVOMzVPaFYweDlVMHVGTzRkcldkNVI4UUFKQ1FLQ3ZKX2F3ZTJXZG5SeFFZVmFVZFFZYW90SDdLTFFsZ0VOUTczV1B3?oc=5",
+    "source": "iProUP",
+    "category": "Altcoins",
+    "date": "2026-12-17T23:01:00+00:00"
   },
   {
     "title": "Cuánto vale Bitcoin hoy, 17 de diciembre de 2026 - iProUP",
@@ -190,133 +318,5 @@
     "source": "TradingView",
     "category": "Mercados",
     "date": "2026-12-17T22:02:28+00:00"
-  },
-  {
-    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "description": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
-    "category": "Altcoins",
-    "date": "2026-12-17T22:02:28+00:00"
-  },
-  {
-    "title": "Esto es lo que ocurrió hoy en el mundo cripto - TradingView",
-    "description": "Esto es lo que ocurrió hoy en el mundo cripto TradingView",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Gd1BlTUtSSTdEd0djd0VCOHVuNjJBN0Q2VGpVb29NUjl5SWZ1XzBmb0tFdFdZb2Q5UEJaMTNBZE9kNTMteWlCWEdhdDMwWlVhUEUtc09BUVBycHpTa0l4LWd3Q0VZNTYxUWJ2eVJpdw?oc=5",
-    "source": "TradingView",
-    "category": "Mercados",
-    "date": "2026-12-17T21:59:21+00:00"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
-    "category": "Bitcoin",
-    "date": "2026-12-17T21:59:21+00:00"
-  },
-  {
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-    "description": "Block didn’t maintain an effective anti-money laundering program, the DOJ said.",
-    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-    "source": "CoinDesk",
-    "category": "Altcoins",
-    "date": "2026-12-17T21:47:02+00:00"
-  },
-  {
-    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-    "description": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
-    "category": "Ethereum",
-    "date": "2026-12-17T21:44:08+00:00"
-  },
-  {
-    "title": "JPMorgan ve pesimismo extremo sobre Bitcoin mientras crece el debate cuántico - DiarioBitcoin",
-    "description": "JPMorgan ve pesimismo extremo sobre Bitcoin mientras crece el debate cuántico DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2d4QTlMdXlKSU9LT0dZT2ZCTlJ4WVNMQWZoMTUzRmp0M010ZVdtRFNMRElKWnc2LUp1SWtuM3c4WmpzbnBqRXAxR00zSXBzZFFreG0wdm5pQl9Kb253LUp4dE9GdXhXNlNRNEozc3lXaUZXcDNITjZUa3NKVmh3SkpFNVozY0JnNzdUMldxVEdHdVR5NjRoTnhVR0VVMGNZQy00R0RibjFfVVEwdkszZHBKSlNtYWNr?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Bitcoin",
-    "date": "2026-12-17T21:24:15+00:00"
-  },
-  {
-    "title": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin - BeInCrypto",
-    "description": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4TzBkSk85VDhONUg3TkxtbkJ5bXVRS2ZVYkJlQ1VLRTVHNVVCU0lBNzVzazc5NllsVEtoMERsTWhJT0JIZXlOdFhBNXdFT3lscG9wUVNFbzBLTWFDenZKa0pJeV9NUWtjVjhpZ19ZREdjRTl0Q2RTcg?oc=5",
-    "source": "BeInCrypto",
-    "category": "Bitcoin",
-    "date": "2026-12-17T21:03:55+00:00"
-  },
-  {
-    "title": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8% - BeInCrypto",
-    "description": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8% BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aYVRtbEtTNEFscXdvMnBOMnE4TE5RUE9FZGxGT3NYWEFKRk1YbndGZzNReXRaLWZSSzVEd0t1cjhFeUEwRXgtQU5OZ0RqQU1ZZnlDZFRPcWpzNFg4anZHQmgxTkZPR2g5?oc=5",
-    "source": "BeInCrypto",
-    "category": "Bitcoin",
-    "date": "2026-12-17T21:03:00+00:00"
-  },
-  {
-    "title": "JPMorgan ve el posicionamiento en bitcoin extremadamente bajista por el temor a la computación cuántica - Criptotendencias",
-    "description": "JPMorgan ve el posicionamiento en bitcoin extremadamente bajista por el temor a la computación cuántica Criptotendencias",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzY2TUNzRU1IZXNLdkN0UnYzZ1ZYUkdaSXl4RVRETDhBbnFhcWN6dDB2ck1yRFBqUFp4VGZQT2ZKV282SjhFVzJhT01xTmhXUjdud2VEUENWZUVXb21BX2pSTVVLV2p5V19LOUsyVk5WQVQ1OXBLQU5SMXp6S2VsTDhGMA?oc=5",
-    "source": "Criptotendencias",
-    "category": "Bitcoin",
-    "date": "2026-12-17T21:01:27+00:00"
-  },
-  {
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "description": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
-    "category": "Mercados",
-    "date": "2026-12-17T20:55:43+00:00"
-  },
-  {
-    "title": "La Unión Europea endureció las sanciones contra Rusia: apuntó a atletas, criptomonedas y petróleo - Diario de Cuyo",
-    "description": "La Unión Europea endureció las sanciones contra Rusia: apuntó a atletas, criptomonedas y petróleo Diario de Cuyo",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1hBU3ZCZXNVS3dfUHlYTmVuZXNqREZUVEVjNGpfbzlzM1ZHTnpoNFlyMENBMjF3c1lIc1h6Z2xaN3dtekdVN0dRNDlSeDVWajMzS0ZBNFdfRWFKVXdpaXloR01lSmpIWlBiOUhZU0lwMFhvWW5SRzNsM05sY2dWQ1pZcnFLX2VTanRfMjROZ0xVYkdTaW9tTWhRZE03dGIyMkNCUzk0b1ZwVGVQUTJwTFl6R29YLS1rVVBsTHJicXozdkRMcV9rVWNGZWdyQ0VYd3FZUlRVVQ?oc=5",
-    "source": "Diario de Cuyo",
-    "category": "Altcoins",
-    "date": "2026-12-17T20:47:43+00:00"
-  },
-  {
-    "title": "El robo de criptomonedas alcanzó un récord de 10.000 millones de dólares en 2026, según Chainalysis - CoinMarketCap",
-    "description": "El robo de criptomonedas alcanzó un récord de 10.000 millones de dólares en 2026, según Chainalysis CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDdKYS1iUHhoR0s2dG1XTTdHUmNYQjc1azFqRkJ0OEhsNEw3RUxIUUs2WERmdnpHdFpIZkE4NVFaNlpIa1IxenBjN01mZUoyQVdYMnczYlNJMmRMU21rVExOODAyLU55NzdzaTlEYUtoNUNfRnVFbWxBMHp1VTNpc056N2RZcmJrLUFReVNiLWhhNVI5OW1v?oc=5",
-    "source": "CoinMarketCap",
-    "category": "Altcoins",
-    "date": "2026-12-17T20:45:00+00:00"
-  },
-  {
-    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "description": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
-    "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-    "source": "CoinDesk",
-    "category": "Altcoins",
-    "date": "2026-12-17T20:44:33+00:00"
-  },
-  {
-    "title": "Bitcoin pierde atractivo frente a los bonos de EE.UU. que ofrecen rendimientos cercanos al 5% - Bloomberg Línea",
-    "description": "Bitcoin pierde atractivo frente a los bonos de EE.UU. que ofrecen rendimientos cercanos al 5% Bloomberg Línea",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORkViUWF5cWktQTFWQ0JORlFmQng0MkZOTkZQbW1ET2lYZnA2YUc0N1FpYy1raHRwUXdRRDF0OTlOcmRZdHV6b01sa2R0b3FjWU9NMjVZWEVJZWhodURKU3c3N3RTUEVXcVBqVkNIcFh5RkNTUjBNQnh2R3hHZjdFTFdXREpUNzYweHlvaV8xRjJnT0FSdHVlVmNDMGZTRFRxQnFhZl81S3BpVzg4QUZBdERUQmIwWGZ3Z3hHRV9ZVG9YajZ5ZFY2YdIB3AFBVV95cUxNRTEwMUFzNnZmdGdHaWtvQnVwYXAteE01bWphQmFHemJQNjZkQkhJMC01N3FYaXVDcnhxWU1jQ0l0bDluM2R3bmhadm5wNUJPZEhmaTA1dC16cHRFWkx4eWRNdng1U19sTUlDTl9nQ1pyYlNOQW5uT2FnWXVVbGJYam40aC1JWWlfMzdKdWxhdkdXTHJ3Xzg2anh0ZjZHcFNlN3A2VXFjcmtkRjdpUTFWejdPUVhSdU5YbVltZzZlcl8ySDBMQTVmSkZZWUhqOHZhQTFRT3dZTTlJN2dX?oc=5",
-    "source": "Bloomberg Línea",
-    "category": "Bitcoin",
-    "date": "2026-12-17T20:36:16+00:00"
-  },
-  {
-    "title": "Ethereum lidera las calificaciones de riesgo de cadenas de S&P Global, por delante de Solana - CoinMarketCap",
-    "description": "Ethereum lidera las calificaciones de riesgo de cadenas de S&P Global, por delante de Solana CoinMarketCap",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemtuU29FQnpYa3pIR09XT2tzNkY2OFJ5dHkzc2dPamJEUjI0T0p4NkpzNUlwNUtiT3ktWmgxLXFucXMxbXBMT0xYb21hTHMwWkNPODRwTW14SFEzMVhmbVQxR19rN0RfY0x1RUo3U2lLbnBzcnRKY3NwdUxtNGdCOTNadklXdXRDOGhoRDFZN0ZNT2ZXaGFwdHJEd2Y?oc=5",
-    "source": "CoinMarketCap",
-    "category": "Ethereum",
-    "date": "2026-12-17T20:30:00+00:00"
-  },
-  {
-    "title": "Precio de Bitcoin hoy, 17 de diciembre de 2026: BTC sube 3,82% - Cripto247",
-    "description": "Precio de Bitcoin hoy, 17 de diciembre de 2026: BTC sube 3,82% Cripto247",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzVQZ0c0anZDMHVNWTFnYVdlWFZRLTVpMVRER0hMWVg0ZU5nMi1Hby00b3hPVXZtRGRDX0x1aEZXbkstOVFlTHVFNEhsRDUwTnRPOVgyWnl3eHV1dnZ2bU56WEpWYl83Vl9oLVlaN2hRdXFTcjV5WlpZc2liV05HNEN6U3Z0VTBwd25FV1pYTG9GZnRtZ01qankwbWlXcjA?oc=5",
-    "source": "Cripto247",
-    "category": "Bitcoin",
-    "date": "2026-12-17T20:25:12+00:00"
   }
 ]
