@@ -1,43 +1,51 @@
 [
   {
+    "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+    "description": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
+    "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+    "source": "CoinDesk",
+    "category": "Altcoins",
+    "date": "2026-12-30T06:01:00+00:00"
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-30T06:00:00+00:00"
+  },
+  {
+    "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+    "description": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
+    "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+    "source": "CoinDesk",
+    "category": "Bitcoin",
+    "date": "2026-12-30T05:47:16+00:00"
+  },
+  {
+    "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+    "description": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund.",
+    "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+    "source": "CoinDesk",
+    "category": "Ethereum",
+    "date": "2026-12-30T05:04:37+00:00"
+  },
+  {
+    "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+    "description": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%.",
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "source": "CoinDesk",
+    "category": "Bitcoin",
+    "date": "2026-12-30T04:50:01+00:00"
+  },
+  {
     "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
     "description": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "Cointelegraph",
     "category": "Altcoins",
     "date": "2026-12-30T03:58:16+00:00"
-  },
-  {
-    "title": "Corea del Sur afirmó que Corea del Norte robó USD 7.000 millones de dólares en criptomonedas - Nexofin",
-    "description": "Corea del Sur afirmó que Corea del Norte robó USD 7.000 millones de dólares en criptomonedas Nexofin",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbndzMmNfNGo4Qi1Uc0JydkNCQU55NXVoekpULXQxVjUxWUdoRF94UXJBY1VKMGFSczBpT3NFUWNiNFc0dWRpNkhLdFYxMUpmX1RwQkk4RFp4aGYtUGhxVzBmNDBHQWt3SVRmUS1lM0JxSlN5UmNhTFZTdFVTYUJyNkZ3SDcyQ2RRVXdrX1M2TTI5VERlLXJCZmhrVGNSRTEtdl9TeUJ1T1FaZTJ4Q0RLR1Y0a1VPaU1UWHNwS3NKZS0zWFRFMEViZ29sNTljdGPSAdQBQVVfeXFMTUJfNDVNaUJxV3MwMFBuZ3NzaVgxblkwS3B0X0JYMVVZWC1odFJKNDNmM3dGUHg3MmI3MnVPNjdldFhQUXdJWlFONDZGVzRrTm9SektTTGZyQkIyOGV6Q2c2YlhVTzBtdmNrV1IwVFNKZFZ4dk5uS0ZVVnZnUENvUmp4RHZfNHJ6MDY5SldTZDJCOTFYVjhmRDQ0bk5jeXVjM01LZWp6S0VQTmdwakFQYnUzX0FSZTNSZjVCb3BCYW91X3doVks1M1RXS0dYNld2VmtWRjQ?oc=5",
-    "source": "Nexofin",
-    "category": "Altcoins",
-    "date": "2026-12-30T02:03:45+00:00"
-  },
-  {
-    "title": "Criptomonedas hoy: cotización de las principales divisas digitales al 29 de diciembre - La Nación",
-    "description": "Criptomonedas hoy: cotización de las principales divisas digitales al 29 de diciembre La Nación",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmk5UWVJVEFMWnlOZENMa0s3LWhINlREaExVS1Z0UEhKamR5cEpmdWpsVlRucllTRHFvZXRlVzNaMmZ3ekROX0ZrZlNHLXV5SERQX19wTWhpRU5yRXZ2aDdpWkhKbEYwNlpfM1lTWG0tOUlobE4zVVRFX2xDYjMtWnZCbGUyU1FSS1k4SnNYNDIwQTBKWERzWWlmdG5ybnR4U0w1QVVXczd1a202blF0ZFRGbUtqODRZTy0wazhlcmN4UUJDZE9hZTIxRGJkNnluQkdv?oc=5",
-    "source": "La Nación",
-    "category": "Mercados",
-    "date": "2026-12-30T02:00:00+00:00"
-  },
-  {
-    "title": "Ethereum hoy: precio, cotización y variación del mercado al 29 de diciembre - La Nación",
-    "description": "Ethereum hoy: precio, cotización y variación del mercado al 29 de diciembre La Nación",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0lqTnR2Z29Bc24xUUo1U3FTanBaY0xNcXZTUDVRWWZPd01PNFJ3T1p1YzNKX2NuSGNiNzhZMy14V21sV2d6VUNDNjNHaVJZcXV5cEJtTGxhM0lNdUd1RVkwRzU0TFo0SmJJTGtkSE9HakdFLUFyVDBKT2RQLVlNaWViQWVGeEhVWl9pd3RfSXUzc240Y3hLNDB0cHJoQjJuR0otbU9sSHp5U2U2Z3Bmb0d6dHZzQ2d5VlVaTnAwLWFxQ2VN?oc=5",
-    "source": "La Nación",
-    "category": "Ethereum",
-    "date": "2026-12-30T02:00:00+00:00"
-  },
-  {
-    "title": "Bitcoin hoy: precio, cotización y variación del mercado al 29 de diciembre - La Nación",
-    "description": "Bitcoin hoy: precio, cotización y variación del mercado al 29 de diciembre La Nación",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3IzNmdIaTFEVUdyVnZDRGQzcEgzVFlrOFZYRkJvTTFNaWJpMHNWTWJvNW1LVmM0NHdtRWZjNlpwU0E4b0RDOS16Wm5yVmNnZ3Vrc1hOMzROVHlHX3ZMV1VTc2N6dzkyOGJHUW9aMlBwbUpKQjUydHBPUTVmdDVPeDdJRVJqY3ZtbUk1NzRhU1U3RmtwR29SU2psMVdBeW5uOWRPUGdPYmFPUEVsMHRDa2NYbUdSYVYwRDFVdFU3azlvT00?oc=5",
-    "source": "La Nación",
-    "category": "Bitcoin",
-    "date": "2026-12-30T02:00:00+00:00"
   },
   {
     "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
@@ -48,92 +56,12 @@
     "date": "2026-12-30T01:54:18+00:00"
   },
   {
-    "title": "Pronóstico del Precio del Bitcoin: el BTC podría romper la resistencia de los 51.000$ si la demanda se mantiene firme - FXStreet",
-    "description": "Pronóstico del Precio del Bitcoin: el BTC podría romper la resistencia de los 51.000$ si la demanda se mantiene firme FXStreet",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOcmtIUVdaNkZCS1BQeE4xb0NVZlNiWVB0U0xwaDBKOW5JUGEzUGh4dmlUMEtuOVoxWFlEMlNiT1RRR0VLOXZFelRtNzdqYnZOUmNnNkNKcGpKdWkycXJiVmlWRW9FdURvd2IwYXJZYXViV2lFVHdWX2NhLTZxRmlNOHdwTjVpVThrX1FkN0ZCNWFMYXhOQ1lvaU5HMFlaY2x2aU9iU2k5d24tMkFkdWhBVW50cllNU196NF9QdktZTUE4VUVWcVhTZnVjNFhsMmd6cHB1R2VzWWJzbF9DcDJrb0hLM0RPR0N5c2RZUHhJMVZ4S3hRMzFuaUdVWTJJT0xHdG5ueFdIdkNZOGc4MnExZjBlYjU4QTI5Tm5XcGd4VXViX2M1eVE?oc=5",
-    "source": "FXStreet",
-    "category": "Bitcoin",
-    "date": "2026-12-30T01:04:03+00:00"
-  },
-  {
-    "title": "Acusan a Corea del Norte de robar US$ 7.000 millones en criptomonedas: Binance sería una de las empresas afectadas - Clarin.com",
-    "description": "Acusan a Corea del Norte de robar US$ 7.000 millones en criptomonedas: Binance sería una de las empresas afectadas Clarin.com",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnFTMzg1REljS2h3TU9uOWQ0VzBva1JkQzVmZldQcHdrN1BvbXNUTkFBYmVCSnJ3empvS3NXdEtiSDY1dW9qQkJ4Z2lPbmgyTTVQWTBVeVNHdmJMTWIzdnNyRWFIQTBMckNRTC01a1ltOHpERTJDWXpMR2pGVTIwNlFiLUhtOFBUWFB1QzFfenVVVkZzTTUyeTVCWm95TFQ2WWIyV05OR2JPczhTNTZYVzJ6SDJkOVpZMnZZaDVzYUR3RjJvT082ZA?oc=5",
-    "source": "Clarin.com",
-    "category": "Altcoins",
-    "date": "2026-12-30T00:52:49+00:00"
-  },
-  {
-    "title": "De SOL a ETH: claves para entender el intercambio de criptomonedas - NewsDigitales",
-    "description": "De SOL a ETH: claves para entender el intercambio de criptomonedas NewsDigitales",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVYtZlc4WjdKQnNudzRmVGpDNkxhUHk4d1hIdnctaWhpMmlncnJ3WlFOZ0dfRzlXQnVGektEaXUxVi0wYzRJNndJNlByR1ZsT09rTHJjb0NlM1QyV0RtUkh4TTNEV3g4Y1hVZFpwUnlBcFFWQlpsYzVBOGhnMTNtNlZrUXJzeE9CQUFBTGVzblc2bGRMSjBTWUtKM0MyYi1sV19MNG43Q2p0ODZNOUdnbm53?oc=5",
-    "source": "NewsDigitales",
-    "category": "Altcoins",
-    "date": "2026-12-29T23:30:00+00:00"
-  },
-  {
-    "title": "Todo sobre la ley GENIUS de criptomonedas: vigencia, aplicación y respuestas sobre la polémica norma - Cripto247",
-    "description": "Todo sobre la ley GENIUS de criptomonedas: vigencia, aplicación y respuestas sobre la polémica norma Cripto247",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMC1JTTZLVVpEUmtPMm5tdjNYSVkyMFlJNU5PUnhxTjRGa0VkOEVjLWpwaHhCYmNPQXZ6TzV3Z2R6WGNaVE54NEJUdm5pbldKTzV0NDQ1dGxNSW1ucHFVZWVDeE5FemtYdGp3dGJfaFpIVHZaWjc3cTlxdHpoOXdMVFFCQkNBcHRyX3E1d2dDbXFRNnRNU242bkx4M25iNW0wYmdmMzd2cXVIbWNqcW4yUGNlY2tHelcyb2dmYlRiUGFQZUhxZEl3ZjhB?oc=5",
-    "source": "Cripto247",
-    "category": "Altcoins",
-    "date": "2026-12-29T23:06:47+00:00"
-  },
-  {
     "title": "21Shares to shutter 9 US crypto ETFs in January",
     "description": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
     "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "Cointelegraph",
     "category": "Ethereum",
     "date": "2026-12-29T23:02:40+00:00"
-  },
-  {
-    "title": "Bitcoin pierde terreno frente al mercado mientras crece la exposición abierta en BTC - DiarioBitcoin",
-    "description": "Bitcoin pierde terreno frente al mercado mientras crece la exposición abierta en BTC DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWC1haHFld2l3QnEzeF9SeTdaLVRPOEpzSzNrYXZIcDNqTFlSRzVxN2NBUThreDJHNktIU0VpajI5ZXZFM09OYXpnaXRtVXJpc09ycVBkTGl5RnVRV2Nxb2VaR3BzamNNVjFhNEI3OWczRURrWkpqdlZPNUNpMEJjd1ZPXzJRRmlzaEhYNkk3WGlmQ1pwZlNOb0QyNHNPOGxBLTFqZGZ4ME9ZRlk3NVY5ZWR5czRyLXJ6WWlNeVQycEdhdw?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Bitcoin",
-    "date": "2026-12-29T23:00:00+00:00"
-  },
-  {
-    "title": "Ethereum pierde terreno frente al mercado, aunque el MACD conserva impulso positivo - DiarioBitcoin",
-    "description": "Ethereum pierde terreno frente al mercado, aunque el MACD conserva impulso positivo DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDlzM2VfLWt0LXN2VUFKUmtLcXFpd1oxVGpKeF9qX0Vtb2FQaWdKRFF6SWNKZVFmNmlHR2pNXzZQSElrYjJBU3lNRkxvYm1na0ltY0JNTzExZlViSTdlNUJwYUhrbExwY2NjZ19CaGZRRVNOeHp0NVE3XzJnMUtiOE9kWkw1RmQxUVlPT0MzelBqeDVxLW5kTDA5OVhrZnV0UHlwajNSUTFnWFpZSmJuNUd4eFdOOTRHdzA3ZUZfcw?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Ethereum",
-    "date": "2026-12-29T23:00:00+00:00"
-  },
-  {
-    "title": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos - BeInCrypto",
-    "description": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wU0FkdW5CUmtXR1ZnOHo2SlNaOW5hNlAyQTl0dGJCemVKcExnY0Npdm1JQ2tOa2xiTWlHWWNhRVd6YjRJTzlfSmhtSTdRX2xkRF9aQTY2dHRCMkxHMkRzRzdRSlptVWNrM25pSlFiTkc?oc=5",
-    "source": "BeInCrypto",
-    "category": "Ethereum",
-    "date": "2026-12-29T22:28:08+00:00"
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
-    "category": "Bitcoin",
-    "date": "2026-12-29T22:19:46+00:00"
-  },
-  {
-    "title": "¿Qué le pasa a bitcoin si los 53 mil millones de dólares de Satoshi finalmente se mueven? - investingLive",
-    "description": "¿Qué le pasa a bitcoin si los 53 mil millones de dólares de Satoshi finalmente se mueven? investingLive",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2FJNmxfNHZuZzdXTHZHODN2ZzRyYktGRDZtajdnM3RSNEozaVFZUEZrM1J1dk5rNHU5SWV3THAzQVlJc3RrcTJRb1JMcDVta09jeDFRcmZqRExkNGJMSFcwT18xemxaWDB0bjJ4ZF9BRjNwVHNnN1FBczNzdUFUUWpHbzUyLXRQSmc1RGhGUjVhNkt1WF9WQkRSaWFIZ1l5bW9udmVEUHU2RUJPN2VCMmhvZnYzSldPUzdDM3dZV1o5NXh5N0E?oc=5",
-    "source": "investingLive",
-    "category": "Bitcoin",
-    "date": "2026-12-29T22:17:22+00:00"
-  },
-  {
-    "title": "Strategy añade 2.500 BTC, pero sus tenencias de Bitcoin por acción caen un 5% - TradingView",
-    "description": "Strategy añade 2.500 BTC, pero sus tenencias de Bitcoin por acción caen un 5% TradingView",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vQ3BZb0cybEI5MVl5UTBmeGdvSmhTMnJfQzJtLW1CU0gtSWJhWDVNTEZOWk91TlNNdEI4WlJfR3J6SmZ6bVg1aVFOdTFsLXJZTWpPR1hkT0lXUFFYczdDb3RHMUE4eTIxaTE3N1JhVQ?oc=5",
-    "source": "TradingView",
-    "category": "Bitcoin",
-    "date": "2026-12-29T22:12:43+00:00"
   },
   {
     "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -152,28 +80,12 @@
     "date": "2026-12-29T22:09:54+00:00"
   },
   {
-    "title": "Tres detonantes de los tres meses fatídicos del bitcoin - Expansión",
-    "description": "Tres detonantes de los tres meses fatídicos del bitcoin Expansión",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0dTTWJoSWFzOG5ZWkpqb1llYzM5cXJtRWRNQmRNUUJjc0szTGZjZVh5VktCdVhpMWtFRjFlWkthbTduR3pCdXVHTEhzbmt0OEtrU09QQ0JhQjRiMGNGekZNbC04cnFNTnJpTHBtRWt3TXNTQl9uQVNueFFOSTdneDF0RldZdktOX1N5eWo4aVFONVJnYlZFd1BYcTZwWDRQVU1BWUY2QllKcEFYcGfSAa4BQVVfeXFMT3gzYWdxMzVJaUlKTTB0S25tOWtIcG9zLTR5MXp3SlJSeUxnRS1uOG5PR0hnT2dtQk1URC11d2xXYjc5RUF0TmdQNnlBN0NVdWJBVld2bm9rQ09PWXVvZHF5TzdiMGFqODVNTWZTZmVLR2JNVVJpazlMcjk1R1ZkWmt0aDBoZHpLd1Q1SnlETWw4UDJCQWw5Z2wyZTgtYzhaRDZGdlRxei11Z1hpSFNn?oc=5",
-    "source": "Expansión",
-    "category": "Bitcoin",
-    "date": "2026-12-29T22:02:32+00:00"
-  },
-  {
     "title": "Solana lender Save to shut down after exploit, citing AI security risks",
     "description": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
     "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "Cointelegraph",
     "category": "Altcoins",
     "date": "2026-12-29T21:59:45+00:00"
-  },
-  {
-    "title": "Bitcoin supera el millón de transacciones en un día, con actividad de Runes - DiarioBitcoin",
-    "description": "Bitcoin supera el millón de transacciones en un día, con actividad de Runes DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVZFbHBfSWxvZ3hZcUR3NnlHYkNsQUhfR1RNUmRXV215MFEyMHdnbE5SOE0yNXF1WTczSkFtaWM1Sm90U2lXZktmZVVJSWl4dVZCNnB2SEphWTZ3Z0FQUFd6ZTU0OFdFRnZ5YUNTV09QNmdvTFprcGF6bGFlekI5SWp2YnBhZzVTcnFkQmFGTGlSeDRVSzNGRFk1amRNNXM5Z3E5OUlOT0hwcDFseF82NEd1YzNIT1k?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Bitcoin",
-    "date": "2026-12-29T21:51:34+00:00"
   },
   {
     "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
@@ -184,76 +96,12 @@
     "date": "2026-12-29T21:25:13+00:00"
   },
   {
-    "title": "El Bitcoin podría recuperar la SMA de 200 semanas en 2027 mientras K33 pronostica una recuperación - FXStreet",
-    "description": "El Bitcoin podría recuperar la SMA de 200 semanas en 2027 mientras K33 pronostica una recuperación FXStreet",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUjJwWUZmVTc2Y3JSMjltSkJyUHNfWmZhd1NzZHFkUnhIWW9LV09wNHQyYmplWGRLV0c0QUZCSzlZNkJOYkszaXMxWUZUMmNsVDJyMjM3MkJINHJqY1F5a3RqeFZZZi01Z1ZZR1BRb3hEZmEzOHhtOUF4NTU2clB2ZEtORmsxUGtrc1c0YlpzLWtndGJpTXlYNl93b0IzSk1nai1TS2pXcFBSM3ZMY0hzREhLWTNXVUZUM1B0VU9PX1J4cGhydWZmZjhDWEpjNk1hVzZZb0dUdENvb00zbllRbzc5ekQtVi1iUHhlTG9XOGxXeUNlSzR1NWJsaGFMSnVzWl9J?oc=5",
-    "source": "FXStreet",
-    "category": "Bitcoin",
-    "date": "2026-12-29T21:08:32+00:00"
-  },
-  {
-    "title": "Bitcoin pierde casi la mitad de su valor en 2026; ¿sigue siendo una buena opción para invertir? - El Diario NY",
-    "description": "Bitcoin pierde casi la mitad de su valor en 2026; ¿sigue siendo una buena opción para invertir? El Diario NY",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTjd3RWhEcjdwWWZtLUJWSWZYS1dxWWx2dzQ5Q2N2U3ZMcUdib3RaZHI3Yk5BRjBKUVBMak4wOWpjWFVCMG5zMGREZnE4WGIyaEF1bDhCcU9La3VrSVZKWE1OeWlTYXlqTEVJT2N4SVV0NDItRXdVTllkcS1zZ1JDZEFkQzhWMkxOOWM2aXIwWkRfdC14T1AwUXNHU01GYjJoNTZIWVkwbmxfaVM3VnJHQzZYR3ZMaXBUY2xyYm9CaFZBbTRFVEE?oc=5",
-    "source": "El Diario NY",
-    "category": "Bitcoin",
-    "date": "2026-12-29T21:00:00+00:00"
-  },
-  {
-    "title": "Ripio: una de las principales billeteras de criptomonedas del país lleva dos días sin habilitar retiros - Letra P",
-    "description": "Ripio: una de las principales billeteras de criptomonedas del país lleva dos días sin habilitar retiros Letra P",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdWF4ZUNXbzVwai1rdDl6dEtGVXk2M1dWS1l5bDM4UWtZNGxLRTRuNDdRMUMwOXJia0tSczF0dWpoYVdxVk5YNURibzJXX2RYcGN3YVFCZzZFbDNBS1BUenBKcU5iTkQwNl9pcHZod3ExZGVwd1c2SnNEMEFxdEFkZzZfZExkUmxsTkxBeFg0djg2Wk5OLUw3NTZCWnpZQU1hOU5SUUtZdl9hNU91YnFPbVhtNTl0clN3NkE1R2hCVjR4VVlSXzNGclRrRTc2Y1lQV0MxVmg4OXcxZm56MWxoS1FiSFhSQQ?oc=5",
-    "source": "Letra P",
-    "category": "Altcoins",
-    "date": "2026-12-29T20:40:00+00:00"
-  },
-  {
     "title": "Ethereum to pause attester slashing amid AI security concerns",
     "description": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
     "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "Cointelegraph",
     "category": "Ethereum",
     "date": "2026-12-29T20:35:54+00:00"
-  },
-  {
-    "title": "Construyen en Vaca Muerta un data center que empezará minando bitcoin - Del Fuego Noticias",
-    "description": "Construyen en Vaca Muerta un data center que empezará minando bitcoin Del Fuego Noticias",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1hUZlNzcmpJX3VEWHBmbWhhZ0dLYmZWb0toT01BT1Itc213SHY5VllvNnlIYUt0RzdtNlFYWml1aVp2Q1A1cWstY3lkSWRicnhwdTRZU0JDdVh5MXZWa3d2UjhwcGFnMExDc3hzdV9UVHJ1dnNiU0tFenZ0R1FLN0N0V1F6ZFROOGxjajluc2xBZmxyM2U2WlZqTmZkd3owRnJKQQ?oc=5",
-    "source": "Del Fuego Noticias",
-    "category": "Bitcoin",
-    "date": "2026-12-29T19:58:51+00:00"
-  },
-  {
-    "title": "Metaplanet invierte en Nudge y prepara una tarjeta con recompensas en Bitcoin - DiarioBitcoin",
-    "description": "Metaplanet invierte en Nudge y prepara una tarjeta con recompensas en Bitcoin DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanR0NENyRXNfMmU0OWNPU19uZTYzYlo5M252eXV5OVNqbnNYcndkYmV5XzNnVGhNRlVKUzN2VHdpV0hMMW9obklqRXFZcGpPZWFveVlxbHY3TTJjamx5Nzg2UndkMUxMR1gtdGRxeEI3OVNhY2hnTzU4YjdIVlo0anFXWkZ2eUduRzBSLXRkVGdfd1N4SXFkYWVpNms1S2Y5MFhobW1OUTRCeGZ5bzkzdmtmcHFsQ1c1?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Bitcoin",
-    "date": "2026-12-29T19:36:12+00:00"
-  },
-  {
-    "title": "Milei excluye a Bitcoin y stablecoins del programa de ciudadanía por inversión - iProUP",
-    "description": "Milei excluye a Bitcoin y stablecoins del programa de ciudadanía por inversión iProUP",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjRYYklMT2ZUekJQUGY0bHV2MWpjeWctOGF2THBfNVg1aHByQTR2UGthUkpGR2t4amlIWjdzRHU2a09JTWpBTTdmQTc5ZlpxNWdUVG1GeUNOdEhqWGVEbExGYzExa3kzaWV6MGVKb215Qm5XQ1I2SzhfeWoybjBBR0kzcy01YzRKcGlqc1pwY2dMMUdrQ2VSMHB2SDBLalJDendlckhGRDZ6WEVGelVURm9jaU41SXfSAbwBQVVfeXFMTnE2R3FmZmFvd1lSTkhzNFRzZE5JX0VTSG5sRWRPa3ZaNXc0NGVaTHk0T3JIeUZSbFBBNkxzQVBFZTc3cXlsVmtmOXU3WS05a0NXV1VueEFRYTdzQW93bHVVWjl6aEpMUmEtZ0lYOGQxNlQ2XzN5bmxrSUpLOHlnUF9IMlE2TGh3c2ppU29WbGQ2cW9CdW5nZFBYOXFONi1RemEwcnN6c1NGVk1qQTZ6ZEQ3QnlYLUVsMU9Ob0c?oc=5",
-    "source": "iProUP",
-    "category": "Bitcoin",
-    "date": "2026-12-29T19:30:00+00:00"
-  },
-  {
-    "title": "noticias de criptomonedas - Secretaría de Integración Social",
-    "description": "noticias de criptomonedas Secretaría de Integración Social",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42WVdHUEE1YWtVM1JCLVE2YnhSb1BYQU5FX2h5OVI5S2lpZEp2alNvaXhpQVhYZ0NKS2ZyX3NmNjRpY21STGxWYW1VMlV3OVFTbGhkVkk3MXN5UWt3c3hPSDFjOA?oc=5",
-    "source": "Secretaría de Integración Social",
-    "category": "Altcoins",
-    "date": "2026-12-29T19:19:36+00:00"
-  },
-  {
-    "title": "Billetera Ripio suspende retiros de dinero: 2 millones de usuarios argentinos en alerta - iProfesional",
-    "description": "Billetera Ripio suspende retiros de dinero: 2 millones de usuarios argentinos en alerta iProfesional",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2VqNHlPaWJzaG9Qbl8wN2NFeGlNdUFsdlI5MWZLZ3hKd3JiMUQtX0w2NUM5N3NvckR1Mnh0VU1ZS2NKbHhKRkoyUnk3OUtPaWRPSDYtZHE1Y1U5ekxwUEFSUGxCdnRuYTFMVGYtVUFlRHJNVTJyR0I1VTd0NndIWDN3U042NWM3SExUa2g4bmNuSExRS0Y0MmNnSVM1WWtvemlNRXpxODllUE10ek5zVE5ELWw1NU5HZ2g2aUp5WVM5NWhEdENxV3NKZjJIanhmSVHSAdcBQVVfeXFMT3hfMjZmVV9QQkVrZklOS1JjTnB6OFhyQlM3ellvTDF6cnMzektmSDVvY0RpUkNxQ2Y2SG9IMDdSZVhLUXZfbVVtMW10SkhfcFZ1bElLbkVKN1I1aDVpckFxUWVka1Y5bV9VRmNCamkyeGFvTUJfOVVGeFl2UFJlazE4ZWpCNXhNSUNBTEZmLUJOSmJlNmtxMHIyZk9zRk51NjVYd1NHaHlQd1ZPWlBQU1hPR1ZxMWhZSUFKdExfbFVvZkhTekVHZjItMjhwODZtbExMOWtNRXc?oc=5",
-    "source": "iProfesional",
-    "category": "Altcoins",
-    "date": "2026-12-29T19:12:00+00:00"
   },
   {
     "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
@@ -272,51 +120,203 @@
     "date": "2026-12-29T19:07:10+00:00"
   },
   {
-    "title": "Una de las principales billeteras de criptomonedas lleva más de 38 horas con retiros suspendidos - Diario Popular",
-    "description": "Una de las principales billeteras de criptomonedas lleva más de 38 horas con retiros suspendidos Diario Popular",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1F4WFVEbEN2cEVPNkN3MW02cjdsOEtlRF96aDNESzRNTGY5RllFcVF4QU5qWHhjSmhyc3FyeWlzRDdsLWQtM2VxS3RQcTZCdG5NMHlvMXFYblVlRW0xRHZHUUlEUC1UZkc5cm5yS3doTnBWZkJQTnJ4SGZEQVl5TmZadHE5bGVUejdXQ0FMcldVNVVoOG9aYXk1cmJfdXB4RG0yQlZXeGE2Q01yRkloMG10ZEFOSENNUzU4NENuU2d5UmhEc0E0bVgwTGJZZ9IBzgFBVV95cUxQZ1F4WFVEbEN2cEVPNkN3MW02cjdsOEtlRF96aDNESzRNTGY5RllFcVF4QU5qWHhjSmhyc3FyeWlzRDdsLWQtM2VxS3RQcTZCdG5NMHlvMXFYblVlRW0xRHZHUUlEUC1UZkc5cm5yS3doTnBWZkJQTnJ4SGZEQVl5TmZadHE5bGVUejdXQ0FMcldVNVVoOG9aYXk1cmJfdXB4RG0yQlZXeGE2Q01yRkloMG10ZEFOSENNUzU4NENuU2d5UmhEc0E0bVgwTGJZZw?oc=5",
-    "source": "Diario Popular",
-    "category": "Altcoins",
-    "date": "2026-12-29T19:00:00+00:00"
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "description": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T17:41:49+00:00"
   },
   {
-    "title": "Pronóstico de Ethereum: Las ballenas acumulan 537.000 ETH mientras la demanda de EE.UU. sigue débil - FXStreet",
-    "description": "Pronóstico de Ethereum: Las ballenas acumulan 537.000 ETH mientras la demanda de EE.UU. sigue débil FXStreet",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaDJIM2p5bUlvR3gxNVRxWkQ4eEFNdXNpbzZRNmNhNUJIYlJMVUFWYnlNbjdNQ2lDQVRuc2tDbTNOcWNkRG51QXZreUVFNEhCRXF6eE1vR0dtVkxNWVZEV0FtSWpUcGdVSGpwY2RkQUktYWtOTFpOX1RDTFlsRzZLQ05EcFo1SWxYeDZ4MVAwbi1UdEVxWW9RNDBaMTFLZFg4RFNUYVZ3YUFaMUFuNGhtbElkUHlFdTRnUkF3dDZsTEh5dDlqcm00Y2RSdE9Xc0luZWUtbndNWFNxWjBsb3FFZ0Q4bWd3MjB4dUVqS1JGcHdZVFk?oc=5",
-    "source": "FXStreet",
+    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+    "description": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+    "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T16:52:31+00:00"
+  },
+  {
+    "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "description": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
+    "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+    "source": "CoinDesk",
+    "category": "Altcoins",
+    "date": "2026-12-29T15:36:05+00:00"
+  },
+  {
+    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+    "description": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+    "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Altcoins",
+    "date": "2026-12-29T15:00:00+00:00"
+  },
+  {
+    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+    "description": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+    "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T13:46:45+00:00"
+  },
+  {
+    "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+    "description": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+    "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+    "source": "CoinDesk",
+    "category": "Bitcoin",
+    "date": "2026-12-29T12:58:52+00:00"
+  },
+  {
+    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+    "description": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+    "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Mercados",
+    "date": "2026-12-29T12:51:46+00:00"
+  },
+  {
+    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+    "description": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T12:11:54+00:00"
+  },
+  {
+    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+    "description": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
+    "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "source": "CoinDesk",
+    "category": "Bitcoin",
+    "date": "2026-12-29T11:15:28+00:00"
+  },
+  {
+    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+    "description": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+    "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T11:00:20+00:00"
+  },
+  {
+    "title": "Crypto’s biggest market winners and losers of 2026",
+    "description": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+    "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T11:00:00+00:00"
+  },
+  {
+    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+    "description": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+    "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Altcoins",
+    "date": "2026-12-29T10:35:56+00:00"
+  },
+  {
+    "title": "Lido plans January governance vote for post-quantum staking transition",
+    "description": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Altcoins",
+    "date": "2026-12-29T09:42:18+00:00"
+  },
+  {
+    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+    "description": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+    "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-29T08:29:09+00:00"
+  },
+  {
+    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+    "description": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
+    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "source": "CoinDesk",
+    "category": "Altcoins",
+    "date": "2026-12-29T07:05:23+00:00"
+  },
+  {
+    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+    "description": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001.",
+    "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+    "source": "CoinDesk",
+    "category": "Altcoins",
+    "date": "2026-12-29T06:55:28+00:00"
+  },
+  {
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "description": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.",
+    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "source": "CoinDesk",
     "category": "Ethereum",
-    "date": "2026-12-29T18:55:28+00:00"
+    "date": "2026-12-29T05:10:02+00:00"
   },
   {
-    "title": "Bitcoin recibe millones, pero su precio sigue en caída - iProUP",
-    "description": "Bitcoin recibe millones, pero su precio sigue en caída iProUP",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbW5vMnlzV3l5ZFhUUlZmakUxNGJ3d2hkZ0J1VHU5TlZzMnkxTEZ4bmtpRDVldlp3NjRxYXdyN3ZPSFVrRXV0TzNHanMyTDlBZTFuNHowUnFBZlV5SG9wbnZINXYtRElTcldNS2FTUGFuWkhrUlpJdFA3Vi1uQ2pQM0EyQkNLYzZjV1NfUl9lb3NGdFBweUp2YXFJOTYwWjMt0gGmAUFVX3lxTE93NHVqRkRQZ3ZnZk5LenhoSEZBaWZheWFYa1l6c3l2anlFSDgzTG9iTFRCNmY3aDBpOGR0MF9BZmpzaldHdVBZVk93TWEzUmxQcWZwSUE3TFZxb3dXYXJZWmwyNE8xUW01d05INEt2MUZ3N2NyNTJGYmU2cHd3RzlwNWVFdlN1cW05ZzZzSlR4bXdxMWhzcGtZR3IwMXhrYWt1UC14UFE?oc=5",
-    "source": "iProUP",
-    "category": "Bitcoin",
-    "date": "2026-12-29T18:33:46+00:00"
-  },
-  {
-    "title": "Panel parlamentario de India considera prematura una regulación integral de las criptomonedas - DiarioBitcoin",
-    "description": "Panel parlamentario de India considera prematura una regulación integral de las criptomonedas DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFZ2b0djN0E3N3VJYUJhT09mcGJXckhHSDdwaTNDZFl4VUJjWFNjOVBUZkRkTTlJU1BWTGVBZUJMd0gwUURyRWM5RXAySUVUTkIzakdicjBYbldET3Rfb3ktM2Z4dlJ6MGpXaWFnVEJITVotenMtU1l5Z05jN204bjUxUkt4ekdiN0k4blNkbFJOOG9jYzV5aUdRWk45NHFiN0U1V3IwYjRtVWFNQjQ2ZkxoVjk5UnJfU3luQjFyWHYwUktTSGV3U292ZVhBSnJz?oc=5",
-    "source": "DiarioBitcoin",
-    "category": "Bitcoin",
-    "date": "2026-12-29T18:09:33+00:00"
-  },
-  {
-    "title": "Plataforma argentina de criptomonedas Ripio suspende operación tras intrusión - Infobae",
-    "description": "Plataforma argentina de criptomonedas Ripio suspende operación tras intrusión Infobae",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFFaa3JRRE5GY2RSLVZJTzVRQU9SUC1lN0NMXzFUS25Iak1CVGtzb2xZZ1pWRldXa3Vja0NZeVI2SHMxQnJoRnpIUWE0M0hzckhTZzBvUmNBTmNtQ3plNTVnc3BTZTJOT2lYYnFVa2xqXzd6RTl6WjM1cERhbF9mY0x6QVVNdVFvNFNpN2N3VjF5c19ZcXBnb3RIaEZ4ODJqcjlQSmZJZTNQRTZTblJqeC1BaW5SLU1YRDluWHltNjVueEVlbmhDOEdn0gHkAUFVX3lxTE1TUmV5TlhTcV8tVFFWbTU0ckQ0NUtpS0YxcnEzeEF1OGlLRVBSbVBkQXdmQ3dkakpBdXJyUFFZbnQwSHd1X1NwM3hOcTd2UGFTb3I4eTRSa0tKMjZFSGhXZjlCbVRwTTY3NkJUOThGZGdQVHFhUEd2bElsdXJac1VQaWFlLTRyZ1MtRWlab01IOW1FSmVCQ3VKWDVjUk5JbVVvLWpFelo3N2RiOVNWZ1h1ZEJzRDY1aF9UWTRYdnUydHNtNGZUQU5pbUE0T0V5QklSb0FreGtUSWUxQl8wOUFiYnBMZA?oc=5",
-    "source": "Infobae",
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "description": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
     "category": "Altcoins",
-    "date": "2026-12-29T18:00:00+00:00"
+    "date": "2026-12-29T04:57:30+00:00"
   },
   {
-    "title": "Mineros de Bitcoin vuelcan su apuesta hacia la inteligencia artificial en 2026 - DiarioBitcoin",
-    "description": "Mineros de Bitcoin vuelcan su apuesta hacia la inteligencia artificial en 2026 DiarioBitcoin",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmNPNFMxOG42OEVmWlA3NmVTSmVSUFNGaXZ0amVwbV9nNUdiNHpJLUw1R2JTZHJ2cm1tU1lLNHZMemp0bmxUUVp2SzZTTDNBX2tTZnUzTWxpNUNIREh2Y283MklKRnZ1S1h0RFI0M0FrNkFHWkVwUkNzUlpzdDMzTkhDZWNmaGNYTzRIcmc1THpwQzVORWt6SEwtNXotR2p3ei1nMndwb21sdnQ3dk5sVGloU2g0QlBf?oc=5",
-    "source": "DiarioBitcoin",
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "description": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "source": "CoinDesk",
     "category": "Bitcoin",
-    "date": "2026-12-29T17:59:33+00:00"
+    "date": "2026-12-29T04:52:00+00:00"
+  },
+  {
+    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+    "description": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Ethereum",
+    "date": "2026-12-29T00:20:45+00:00"
+  },
+  {
+    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+    "description": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+    "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Altcoins",
+    "date": "2026-12-28T21:14:45+00:00"
+  },
+  {
+    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "description": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Ethereum",
+    "date": "2026-12-28T20:56:12+00:00"
+  },
+  {
+    "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+    "description": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said.",
+    "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+    "source": "CoinDesk",
+    "category": "Regulación",
+    "date": "2026-12-28T20:34:24+00:00"
+  },
+  {
+    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+    "description": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Ethereum",
+    "date": "2026-12-28T19:40:06+00:00"
+  },
+  {
+    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+    "description": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+    "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "category": "Bitcoin",
+    "date": "2026-12-28T19:17:10+00:00"
   }
 ]
